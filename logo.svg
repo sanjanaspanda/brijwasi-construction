@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Construction Helmet SVG -->
+  
+  <!-- Hard hat main shell -->
+  <defs>
+    <linearGradient id="helmetGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="brimGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF8C00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF6347;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Helmet brim/bill -->
+  <ellipse cx="100" cy="130" rx="85" ry="25" fill="url(#brimGradient)" />
+  
+  <!-- Helmet main dome -->
+  <path d="M 30 120 Q 30 60 100 40 Q 170 60 170 120 Z" fill="url(#helmetGradient)" stroke="#E6A000" stroke-width="1.5"/>
+  
+  <!-- Helmet shine/highlight -->
+  <ellipse cx="80" cy="70" rx="25" ry="20" fill="white" opacity="0.3" />
+  
+  <!-- Front band/stripe -->
+  <rect x="80" y="110" width="40" height="8" fill="#E6A000" rx="2" />
+  
+  <!-- Side supports -->
+  <line x1="50" y1="100" x2="50" y2="135" stroke="#E6A000" stroke-width="2" stroke-linecap="round" />
+  <line x1="150" y1="100" x2="150" y2="135" stroke="#E6A000" stroke-width="2" stroke-linecap="round" />
+  
+  <!-- Chin strap -->
+  <path d="M 60 135 Q 100 150 140 135" stroke="#D4A000" stroke-width="2" fill="none" stroke-linecap="round" />
+  
+  <!-- Accent square badge (safety/construction symbol) -->
+  <rect x="85" y="85" width="30" height="30" fill="#FFFFFF" stroke="#FF6347" stroke-width="1.5" rx="3" />
+  <text x="100" y="107" font-size="20" font-weight="bold" fill="#FF6347" text-anchor="middle" font-family="Arial, sans-serif">⚒</text>
+</svg>
